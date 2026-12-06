@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Assets\DiskCleaner.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\DiskCleaner.ico" />
+    <None Remove="Assets\OverviewIllustration.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\DiskCleaner.ico" />
+    <Resource Include="Assets\OverviewIllustration.png" />
+  </ItemGroup>
+
+</Project>
